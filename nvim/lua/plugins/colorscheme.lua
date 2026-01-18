@@ -84,7 +84,8 @@ return {
         }
       end)
 
-      lush(angel_glitch_green)
+      -- Don't auto-apply the theme, just register it
+      -- lush(angel_glitch_green)
       
       -- Register the custom colorscheme
       vim.api.nvim_create_user_command("ColorschemeAngelGlitch", function()

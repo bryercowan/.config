@@ -37,6 +37,9 @@ nnn/mounts/
 # Github Copilot credentials
 github-copilot/
 
+# Raycast config with API tokens
+raycast/
+
 # Backup files
 *.bak
 *backup*
